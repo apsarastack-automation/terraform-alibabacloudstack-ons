@@ -27,7 +27,7 @@
       "zh-Hans": "ONS实例的备注。",
       "en-US": "The remark for the ONS instance."
     },
-    "default": ""
+    "default": "for terraform"
   },
   "tps_receive_max": {
     "description": "The maximum TPS for receiving messages.",
