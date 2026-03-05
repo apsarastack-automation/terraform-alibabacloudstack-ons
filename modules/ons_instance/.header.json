@@ -1,0 +1,14 @@
+{
+  "title": {
+    "zh-Hans": "ONS实例模块",
+    "en-US": "ONS Instance Module"
+  },
+  "overview": {
+    "zh-Hans": "该模块用于在阿里云 Stack 上创建ONS（RocketMQ）实例、Topic和Group，支持动态Topic定义和Group管理。",
+    "en-US": "This module is used to create ONS (RocketMQ) instances, topics, and groups on Alibaba Cloud Stack, supporting dynamic topic definitions and group management."
+  },
+  "description": {
+    "zh-Hans": "用于创建ONS实例、Topic和Group的Terraform模块",
+    "en-US": "Terraform module for creating ONS instances, topics, and groups"
+  }
+}

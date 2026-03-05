@@ -1,0 +1,71 @@
+{
+  "instance_name": {
+    "description": "The name of the ONS instance to create.",
+    "type": "string",
+    "optional": false,
+    "i18n": {
+      "zh-Hans": "要创建的ONS实例名称。",
+      "en-US": "The name of the ONS instance to create."
+    }
+  },
+  "remark": {
+    "description": "The remark for the ONS instance.",
+    "type": "string",
+    "optional": true,
+    "i18n": {
+      "zh-Hans": "ONS实例的备注。",
+      "en-US": "The remark for the ONS instance."
+    },
+    "default": ""
+  },
+  "tps_receive_max": {
+    "description": "The maximum TPS for receiving messages.",
+    "type": "number",
+    "optional": true,
+    "i18n": {
+      "zh-Hans": "接收消息的最大TPS。",
+      "en-US": "The maximum TPS for receiving messages."
+    },
+    "default": "500"
+  },
+  "tps_send_max": {
+    "description": "The maximum TPS for sending messages.",
+    "type": "number",
+    "optional": true,
+    "i18n": {
+      "zh-Hans": "发送消息的最大TPS。",
+      "en-US": "The maximum TPS for sending messages."
+    },
+    "default": "500"
+  },
+  "topic_capacity": {
+    "description": "The topic capacity of the ONS instance.",
+    "type": "number",
+    "optional": true,
+    "i18n": {
+      "zh-Hans": "ONS实例的主题容量。",
+      "en-US": "The topic capacity of the ONS instance."
+    },
+    "default": "50"
+  },
+  "topic_definitions": {
+    "description": "Map of topic names to their configurations",
+    "type": "map(map(string))",
+    "optional": true,
+    "i18n": {
+      "zh-Hans": "Topic名称到其配置的映射。",
+      "en-US": "Map of topic names to their configurations."
+    },
+    "default": "{}"
+  },
+  "group_definitions": {
+    "description": "Map of group IDs to their configurations",
+    "type": "map(map(string))",
+    "optional": true,
+    "i18n": {
+      "zh-Hans": "Group ID到其配置的映射。",
+      "en-US": "Map of group IDs to their configurations."
+    },
+    "default": "{}"
+  }
+}

@@ -1,0 +1,30 @@
+{
+  "ons_instance_id": {
+    "description": "The ID of the ONS instance.",
+    "i18n": {
+      "zh-Hans": "ONS实例的ID。",
+      "en-US": "The ID of the ONS instance."
+    }
+  },
+  "ons_instance_name": {
+    "description": "The name of the ONS instance.",
+    "i18n": {
+      "zh-Hans": "ONS实例的名称。",
+      "en-US": "The name of the ONS instance."
+    }
+  },
+  "ons_topic_names": {
+    "description": "The names of the ONS topics that were created.",
+    "i18n": {
+      "zh-Hans": "创建的ONS Topic名称列表。",
+      "en-US": "The names of the ONS topics that were created."
+    }
+  },
+  "ons_group_ids": {
+    "description": "The IDs of the ONS groups that were created.",
+    "i18n": {
+      "zh-Hans": "创建的ONS Group ID列表。",
+      "en-US": "The IDs of the ONS groups that were created."
+    }
+  }
+}
