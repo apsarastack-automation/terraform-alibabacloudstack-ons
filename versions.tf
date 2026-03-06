@@ -3,7 +3,7 @@ terraform {
   required_providers {
     alibabacloudstack = {
       source  = "aliyun/alibabacloudstack"
-      version = ">= 3.18.24, < 3.19.0"
+      version = ">= 3.18.25, < 3.19.0"
     }
   }
 }

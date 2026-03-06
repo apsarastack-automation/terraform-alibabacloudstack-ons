@@ -13,7 +13,7 @@ variable "name" {
 variable "remark" {
   description = "The remark for the ONS instance."
   type        = string
-  default     = "for terraform"
+  default     = ""
 }
 
 variable "tps_receive_max" {
@@ -37,7 +37,7 @@ variable "topic_capacity" {
 variable "cluster" {
   description = "The cluster name for the ONS instance."
   type        = string
-  default     = "cluster1"
+  default     = ""
 }
 
 variable "independent_naming" {

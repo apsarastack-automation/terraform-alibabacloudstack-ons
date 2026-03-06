@@ -38,3 +38,9 @@ variable "group_definitions" {
   type        = map(map(string))
   default     = {}
 }
+
+variable "cluster" {
+  description = "The cluster name for the ONS instance."
+  type        = string
+  default     = ""
+}

@@ -67,5 +67,15 @@
       "en-US": "Map of group IDs to their configurations."
     },
     "default": "{}"
+  },
+  "cluster": {
+    "description": "The cluster name for the ONS instance.",
+    "type": "string",
+    "optional": true,
+    "i18n": {
+      "zh-Hans": "ONS 实例的集群名称。",
+      "en-US": "The cluster name for the ONS instance."
+    },
+    "default": ""
   }
 }

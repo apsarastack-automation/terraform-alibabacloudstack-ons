@@ -5,7 +5,7 @@ run "validate" {
   }
   variables {
     name        = "tfons"
-    remark      = "Test ONS instance"
+    remark      = "Test_ONS_instance"
     topic_definitions = {
       test_topic = {
         message_type = 0

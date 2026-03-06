@@ -7,4 +7,5 @@ module "ons_instance" {
   topic_capacity    = var.topic_capacity
   topic_definitions = var.topic_definitions
   group_definitions = var.group_definitions
+  cluster           = var.cluster
 }

@@ -4,6 +4,10 @@ data "alibabacloudstack_ons_instances" "default" {
   ids = [coalesce(var.ons_instance_id, "fake_id")]
 }
 
+data "alibabacloudstack_ons_clusters" "default" {
+  ids = var.cluster != "" ? [var.cluster] : null
+}
+
 # --- Control flags ---
 
 locals {
@@ -18,10 +22,22 @@ resource "alibabacloudstack_ons_instance" "default" {
   tps_receive_max    = var.tps_receive_max
   tps_send_max       = var.tps_send_max
   topic_capacity     = var.topic_capacity
-  cluster            = var.cluster
+  cluster            = data.alibabacloudstack_ons_clusters.default.clusters.0.id
   independent_naming = var.independent_naming
   name               = var.name
-  remark             = var.remark
+  remark             = var.remark == "" ? null : var.remark
+  lifecycle {
+    precondition {
+      condition     = !local.create_instance || var.name != ""
+      error_message = "When creating a new ONS instance (ons_instance_id is empty), 'name' must be provided."
+    }
+    precondition {
+      condition     = length(data.alibabacloudstack_ons_clusters.default.clusters) > 0
+      error_message = "The specified ONS cluster '${var.cluster}' does not exist."
+    }
+
+    ignore_changes = [cluster]
+  }
 }
 
 # --- ONS Instance derived locals ---
@@ -43,7 +59,6 @@ resource "alibabacloudstack_ons_topic" "default" {
   message_type = each.value.message_type
   remark       = each.value.remark
 
-  depends_on = [alibabacloudstack_ons_instance.default]
 }
 
 # --- ONS Group Resources ---
@@ -55,5 +70,4 @@ resource "alibabacloudstack_ons_group" "default" {
   instance_id = local.ons_instance_id
   remark      = each.value.remark
 
-  depends_on = [alibabacloudstack_ons_instance.default]
 }

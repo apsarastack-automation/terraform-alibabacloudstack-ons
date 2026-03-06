@@ -44,7 +44,7 @@ This example creates a new ONS (RocketMQ) instance with topics and groups.
 
 | Name | Version |
 |------|---------|
-| alibabacloudstack | >= 3.18.24, < 3.19.0 |
+| alibabacloudstack | >= 3.18.25, < 3.19.0 |
 
 ## Module
 
