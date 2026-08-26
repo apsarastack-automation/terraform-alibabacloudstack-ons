@@ -7,7 +7,7 @@ variable "ons_instance_id" {
 variable "name" {
   description = "The name of the ONS instance."
   type        = string
-  default     = ""
+  default     = "terraform-test-ons-instance"
 }
 
 variable "remark" {

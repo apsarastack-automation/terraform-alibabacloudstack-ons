@@ -44,10 +44,10 @@ resource "alibabacloudstack_ons_instance" "default" {
 
 locals {
   # The actual ONS instance ID (either newly created or pre-existing)
-  ons_instance_id = local.create_instance ? alibabacloudstack_ons_instance.default.0.id : (length(data.alibabacloudstack_ons_instances.default.ids) > 0 ? data.alibabacloudstack_ons_instances.default.ids.0 : "")
+  ons_instance_id = local.create_instance ? (length(alibabacloudstack_ons_instance.default) > 0 ? alibabacloudstack_ons_instance.default.0.id : "") : (length(data.alibabacloudstack_ons_instances.default.ids) > 0 ? data.alibabacloudstack_ons_instances.default.ids.0 : "")
 
   # The actual ONS instance name
-  ons_instance_name = local.create_instance ? alibabacloudstack_ons_instance.default.0.name : (length(data.alibabacloudstack_ons_instances.default.instances) > 0 ? data.alibabacloudstack_ons_instances.default.instances.0.instance_name : "")
+  ons_instance_name = local.create_instance ? (length(alibabacloudstack_ons_instance.default) > 0 ? alibabacloudstack_ons_instance.default.0.name : "") : (length(data.alibabacloudstack_ons_instances.default.instances) > 0 ? data.alibabacloudstack_ons_instances.default.instances.0.instance_name : "")
 }
 
 # --- ONS Topic Resources ---
